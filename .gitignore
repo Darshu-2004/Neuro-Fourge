@@ -1,0 +1,38 @@
+# Secrets
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Local editor state
+.vscode/
+
+# Data / models (large files)
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.gguf
+data/
+results/
+*.jsonl
+*.faiss
+datasets/
+baselines/
+qdrant_storage/
+vector_db/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

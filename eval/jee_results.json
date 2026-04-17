@@ -1,0 +1,156 @@
+{
+  "rows": [
+    {
+      "id": "M1",
+      "domain": "math",
+      "correct": "36",
+      "llm": "156",
+      "nsrag": "36",
+      "llm_ok": false,
+      "nsrag_ok": true
+    },
+    {
+      "id": "M2",
+      "domain": "math",
+      "correct": "5",
+      "llm": "5",
+      "nsrag": "5",
+      "llm_ok": true,
+      "nsrag_ok": true
+    },
+    {
+      "id": "M3",
+      "domain": "math",
+      "correct": "155",
+      "llm": "65",
+      "nsrag": "155.0",
+      "llm_ok": false,
+      "nsrag_ok": true
+    },
+    {
+      "id": "M4",
+      "domain": "math",
+      "correct": "9",
+      "llm": "9",
+      "nsrag": "9",
+      "llm_ok": true,
+      "nsrag_ok": true
+    },
+    {
+      "id": "M5",
+      "domain": "math",
+      "correct": "120",
+      "llm": "120",
+      "nsrag": "120",
+      "llm_ok": true,
+      "nsrag_ok": true
+    },
+    {
+      "id": "P1",
+      "domain": "physics",
+      "correct": "34.64",
+      "llm": "40",
+      "nsrag": "34.64",
+      "llm_ok": false,
+      "nsrag_ok": true
+    },
+    {
+      "id": "P2",
+      "domain": "physics",
+      "correct": "2.5",
+      "llm": "5",
+      "nsrag": "ERR",
+      "llm_ok": false,
+      "nsrag_ok": false
+    },
+    {
+      "id": "P3",
+      "domain": "physics",
+      "correct": "8",
+      "llm": "6.04%",
+      "nsrag": "The final answer is 5% error.",
+      "llm_ok": false,
+      "nsrag_ok": false
+    },
+    {
+      "id": "P4",
+      "domain": "physics",
+      "correct": "6",
+      "llm": "6%",
+      "nsrag": "6 percent error in volume.",
+      "llm_ok": true,
+      "nsrag_ok": true
+    },
+    {
+      "id": "P5",
+      "domain": "physics",
+      "correct": "15",
+      "llm": "15",
+      "nsrag": "1500",
+      "llm_ok": true,
+      "nsrag_ok": false
+    },
+    {
+      "id": "C1",
+      "domain": "chemistry",
+      "correct": "2.0",
+      "llm": "2",
+      "nsrag": "2.00",
+      "llm_ok": true,
+      "nsrag_ok": true
+    },
+    {
+      "id": "C2",
+      "domain": "chemistry",
+      "correct": "4.74",
+      "llm": "4.75",
+      "nsrag": "4.74",
+      "llm_ok": true,
+      "nsrag_ok": true
+    },
+    {
+      "id": "C3",
+      "domain": "chemistry",
+      "correct": "2",
+      "llm": "2",
+      "nsrag": "Two moles of water.",
+      "llm_ok": true,
+      "nsrag_ok": false
+    },
+    {
+      "id": "C4",
+      "domain": "chemistry",
+      "correct": "0.5",
+      "llm": "1",
+      "nsrag": "1.0000 mol",
+      "llm_ok": false,
+      "nsrag_ok": false
+    },
+    {
+      "id": "C5",
+      "domain": "chemistry",
+      "correct": "2.87",
+      "llm": "2.87",
+      "nsrag": "2.87",
+      "llm_ok": true,
+      "nsrag_ok": true
+    }
+  ],
+  "scores": {
+    "math": {
+      "n": 5,
+      "llm": 3,
+      "nsrag": 5
+    },
+    "physics": {
+      "n": 5,
+      "llm": 2,
+      "nsrag": 2
+    },
+    "chemistry": {
+      "n": 5,
+      "llm": 4,
+      "nsrag": 3
+    }
+  }
+}
