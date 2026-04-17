@@ -27,6 +27,7 @@ results/
 *.faiss
 datasets/
 baselines/
+benchmarks/
 qdrant_storage/
 vector_db/
 
